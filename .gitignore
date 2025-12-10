@@ -1,0 +1,13 @@
+# Ignore raw data (too big, and belongs to the user, not the tool)
+data/
+*.xpt
+*.xml
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Force Git to track our "Proof" files even if they are data-like
+!compiled_metadata.json
