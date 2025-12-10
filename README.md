@@ -1,4 +1,5 @@
 # Active Define: The Clinical Semantic Layer
+![Dashboard Screenshot](assets/dashboard_demo.png)](assets/dashboard_demo.png)
 
 **Active Define** transforms `define.xml` from a passive documentation artifact into an **executable semantic graph**. 
 
